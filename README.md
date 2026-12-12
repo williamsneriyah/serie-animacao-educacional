@@ -1,1 +1,1 @@
-# -serie-animacao-educacional-
+# serie-animacao-educacional
