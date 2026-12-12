@@ -1,0 +1,10 @@
+# Blender backup files
+*.blend1
+*.blend2
+# Per-frame render sequences (keep final previews, not every frame)
+**/renders/preview/
+**/renders/preview_variant/
+**/frames/
+# OS / editor noise
+.DS_Store
+__pycache__/
